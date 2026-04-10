@@ -1,0 +1,18 @@
+api_version = "2026-04"
+
+[[extensions]]
+name = "BXGY Discount Function"
+handle = "bxgy"
+type = "function"
+uid = "ca4b4648-259d-ff37-72d6-bf0f999fea2061f60355"
+description = "Buy X Get Y discount function with advanced rule support"
+
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  export = "cart_lines_discounts_generate_run"
+
+  [extensions.build]
+  command = "cargo build --target=wasm32-unknown-unknown --release"
+  path = "target/wasm32-unknown-unknown/release/bxgy.wasm"
+  watch = [ "src/**/*.rs" ]

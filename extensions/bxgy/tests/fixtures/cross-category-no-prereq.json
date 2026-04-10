@@ -1,0 +1,39 @@
+{
+  "payload": {
+    "export": "cart_lines_discounts_generate_run",
+    "target": "cart.lines.discounts.generate.run",
+    "input": {
+      "cart": {
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/1",
+            "quantity": 1,
+            "sellingPlanAllocation": null,
+            "cost": {
+              "subtotalAmount": {
+                "amount": "30.00",
+                "currencyCode": "USD"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/20",
+              "product": {
+                "id": "gid://shopify/Product/20",
+                "metafield": null
+              }
+            }
+          }
+        ]
+      },
+      "discount": {
+        "metafield": {
+          "value": "{\"enabled\":true,\"discount_application_strategy\":\"FIRST\",\"rules\":[{\"id\":\"rule-cross-1\",\"rule_type\":\"cross_category\",\"enabled\":true,\"prerequisite_product_ids\":[\"gid://shopify/Product/10\"],\"target_product_ids\":[\"gid://shopify/Product/20\"],\"discount_type\":\"free\"}]}"
+        }
+      }
+    },
+    "output": {
+      "operations": []
+    }
+  }
+}

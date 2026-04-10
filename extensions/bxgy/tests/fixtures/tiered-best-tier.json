@@ -1,0 +1,213 @@
+{
+  "payload": {
+    "export": "cart_lines_discounts_generate_run",
+    "target": "cart.lines.discounts.generate.run",
+    "input": {
+      "cart": {
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/1",
+            "quantity": 1,
+            "sellingPlanAllocation": null,
+            "cost": {
+              "subtotalAmount": {
+                "amount": "10.00",
+                "currencyCode": "USD"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/1",
+              "product": {
+                "id": "gid://shopify/Product/1",
+                "metafield": null
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/2",
+            "quantity": 1,
+            "sellingPlanAllocation": null,
+            "cost": {
+              "subtotalAmount": {
+                "amount": "10.00",
+                "currencyCode": "USD"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/2",
+              "product": {
+                "id": "gid://shopify/Product/1",
+                "metafield": null
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/3",
+            "quantity": 1,
+            "sellingPlanAllocation": null,
+            "cost": {
+              "subtotalAmount": {
+                "amount": "10.00",
+                "currencyCode": "USD"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/3",
+              "product": {
+                "id": "gid://shopify/Product/1",
+                "metafield": null
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/4",
+            "quantity": 1,
+            "sellingPlanAllocation": null,
+            "cost": {
+              "subtotalAmount": {
+                "amount": "10.00",
+                "currencyCode": "USD"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/4",
+              "product": {
+                "id": "gid://shopify/Product/1",
+                "metafield": null
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/5",
+            "quantity": 1,
+            "sellingPlanAllocation": null,
+            "cost": {
+              "subtotalAmount": {
+                "amount": "10.00",
+                "currencyCode": "USD"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/5",
+              "product": {
+                "id": "gid://shopify/Product/1",
+                "metafield": null
+              }
+            }
+          }
+        ]
+      },
+      "discount": {
+        "metafield": {
+          "value": "{\"enabled\":true,\"discount_application_strategy\":\"FIRST\",\"rules\":[{\"id\":\"rule-tiered-1\",\"rule_type\":\"tiered\",\"enabled\":true,\"prerequisite_product_ids\":[\"gid://shopify/Product/1\"],\"target_product_ids\":[\"gid://shopify/Product/1\"],\"tiers_json\":[{\"min_qty\":3,\"discount_pct\":10},{\"min_qty\":5,\"discount_pct\":20}]}]}"
+        }
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "productDiscountsAdd": {
+            "candidates": [
+              {
+                "associatedDiscountCode": null,
+                "message": "BXGY tier 20%: rule-tiered-1",
+                "prerequisites": null,
+                "targets": [
+                  {
+                    "cartLine": {
+                      "id": "gid://shopify/CartLine/1",
+                      "quantity": null
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": "20.0"
+                  }
+                }
+              },
+              {
+                "associatedDiscountCode": null,
+                "message": "BXGY tier 20%: rule-tiered-1",
+                "prerequisites": null,
+                "targets": [
+                  {
+                    "cartLine": {
+                      "id": "gid://shopify/CartLine/2",
+                      "quantity": null
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": "20.0"
+                  }
+                }
+              },
+              {
+                "associatedDiscountCode": null,
+                "message": "BXGY tier 20%: rule-tiered-1",
+                "prerequisites": null,
+                "targets": [
+                  {
+                    "cartLine": {
+                      "id": "gid://shopify/CartLine/3",
+                      "quantity": null
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": "20.0"
+                  }
+                }
+              },
+              {
+                "associatedDiscountCode": null,
+                "message": "BXGY tier 20%: rule-tiered-1",
+                "prerequisites": null,
+                "targets": [
+                  {
+                    "cartLine": {
+                      "id": "gid://shopify/CartLine/4",
+                      "quantity": null
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": "20.0"
+                  }
+                }
+              },
+              {
+                "associatedDiscountCode": null,
+                "message": "BXGY tier 20%: rule-tiered-1",
+                "prerequisites": null,
+                "targets": [
+                  {
+                    "cartLine": {
+                      "id": "gid://shopify/CartLine/5",
+                      "quantity": null
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": "20.0"
+                  }
+                }
+              }
+            ],
+            "selectionStrategy": "FIRST"
+          }
+        }
+      ]
+    }
+  }
+}
